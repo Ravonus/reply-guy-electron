@@ -1,0 +1,37 @@
+/* agents-desktop/src/renderer/tailwind.css */
+@import "tailwindcss";
+
+/* Tell Tailwind where to scan for class names (relative to this file) */
+@source "../renderer/**/*.{ts,tsx,html}";
+
+/* Global styles (optional) */
+:root {
+  /* custom vars if you want */
+}
+
+body {
+  @apply bg-neutral-100 text-neutral-900;
+}
+
+/* Reusable component classes */
+@layer components {
+  .card {
+    @apply bg-white rounded-xl border border-neutral-200 shadow-sm;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md px-3 py-1.5 border text-sm border-neutral-300 hover:bg-neutral-50;
+  }
+
+  .btn-primary {
+    @apply bg-black text-white border-black hover:bg-neutral-800;
+  }
+
+  .input {
+    @apply w-full rounded-md border border-neutral-300 px-3 py-2 outline-none focus:ring-2 focus:ring-black;
+  }
+
+  .label {
+    @apply text-sm font-medium text-neutral-700;
+  }
+}

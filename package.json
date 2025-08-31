@@ -1,0 +1,36 @@
+{
+  "name": "agents-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "postinstall": "electron-builder install-app-deps",
+    "pack": "npm run build && electron-builder -p never --config build/electron-builder.cjs",
+    "pack:mac": "npm run build && electron-builder --mac -p never --config build/electron-builder.cjs",
+    "pack:win": "npm run build && electron-builder --win -p never --config build/electron-builder.cjs",
+    "pack:linux": "npm run build && electron-builder --linux -p never --config build/electron-builder.cjs",
+    "rebuild:native": "electron-rebuild -f -w bufferutil -w utf-8-validate"
+  },
+  "dependencies": {
+    "electron-store": "^10.1.0",
+    "socket.io-client": "4.7.5",
+    "ws": "^8.18.3",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.12",
+    "autoprefixer": "^10.4.21",
+    "cross-env": "7.0.3",
+    "electron": "31.4.0",
+    "electron-builder": "24.13.3",
+    "electron-updater": "6.3.9",
+    "electron-vite": "2.1.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.12",
+    "typescript": "5.5.4",
+    "vite": "5.4.2"
+  }
+}

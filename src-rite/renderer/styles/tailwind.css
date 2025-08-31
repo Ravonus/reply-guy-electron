@@ -1,0 +1,28 @@
+/* Tailwind entry (assumes your toolchain processes this file) */
+@import "tailwindcss";
+@source "../**/*.{ts,tsx,html}";
+
+:root { --radius: 8px; }
+html, body, #app { height: 100%; }
+body { @apply bg-neutral-100 text-neutral-900; }
+
+.container-app { @apply h-full grid grid-cols-[240px_1fr] grid-rows-[56px_1fr]; }
+
+.sidebar { @apply col-span-1 row-span-2 bg-white border-r border-neutral-200; }
+.topbar  { @apply col-start-2 row-start-1 bg-white border-b border-neutral-200 flex items-center justify-between px-4; }
+.content { @apply col-start-2 row-start-2 p-6 overflow-auto; }
+
+.btn { @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-md border border-neutral-300 hover:bg-neutral-50 text-sm; }
+.btn-primary { @apply bg-black text-white border-black hover:bg-neutral-800; }
+.badge { @apply inline-block text-xs px-2 py-0.5 rounded-full bg-neutral-200; }
+.badge-ok { @apply bg-green-200; }
+.badge-warn { @apply bg-yellow-200; }
+.badge-err { @apply bg-red-200; }
+
+.card { @apply bg-white rounded-lg border border-neutral-200 p-4; }
+.input { @apply w-full rounded-md border border-neutral-300 px-3 py-2 outline-none focus:ring-2 focus:ring-black; }
+.label { @apply text-sm font-medium text-neutral-700; }
+
+.table { @apply w-full border-collapse; }
+.table th { @apply text-left text-xs uppercase tracking-wide text-neutral-500 border-b border-neutral-200 py-2; }
+.table td { @apply border-b border-neutral-100 py-2 text-sm; }
