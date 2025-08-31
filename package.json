@@ -16,12 +16,18 @@
   },
   "dependencies": {
     "electron-store": "^10.1.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.8.2",
     "socket.io-client": "4.7.5",
     "ws": "^8.18.3",
     "zod": "3.23.8"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.12",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.2",
     "autoprefixer": "^10.4.21",
     "cross-env": "7.0.3",
     "electron": "31.4.0",
